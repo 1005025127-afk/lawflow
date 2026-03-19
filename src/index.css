@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  --color-morning-mist: #F8F9FA;
+  --color-brand-blue: #2563EB;
+  --color-match-green: #E9F5E9;
+  --font-serif: "Source Han Serif SC", "思源宋体", serif;
+}
+
+@layer base {
+  body {
+    @apply bg-morning-mist text-slate-900 antialiased;
+  }
+}
+
+@utility glass {
+  @apply bg-white/40 backdrop-blur-md border border-white/20 shadow-xl;
+}
+
+@utility glass-card {
+  @apply glass rounded-2xl transition-all duration-500 hover:shadow-2xl hover:shadow-brand-blue/10;
+}
+
+@utility blue-glow {
+  @apply shadow-[0_0_15px_rgba(37,99,235,0.3)];
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #E2E8F0;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #CBD5E1;
+}
+
+/* Animations */
+@keyframes pulse-soft {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.8; transform: scale(1.02); }
+}
+
+.animate-pulse-soft {
+  animation: pulse-soft 3s infinite ease-in-out;
+}

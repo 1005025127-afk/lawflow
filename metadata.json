@@ -1,0 +1,7 @@
+{
+  "name": "LSE 法律案情结构化引擎",
+  "description": "全流程法律案情结构化、要件诊断与类案检索驱动系统",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
